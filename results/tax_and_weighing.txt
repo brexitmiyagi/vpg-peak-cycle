@@ -1,0 +1,13 @@
+annual tax = $0.68m + 23.5% of pre-tax income (R2 0.64); profit-weighted rate 26.9%
+   at $8m pre-tax the fit implies 32%
+   at $20m pre-tax the fit implies 27%
+   at $30m pre-tax the fit implies 26%
+   at $40m pre-tax the fit implies 25%
+15 quarters with pre-tax >= $6m: rates 19%-33%; small-profit quarters: 2020Q1 32%, 2020Q2 28%, 2021Q2 6%, 2024Q3 340%, 2025Q2 66%, 2026Q3 72%
+10-Q Note 5: Q3 2026 rate 72.4% (GAAP), driven by geographic mix, valuation allowances and currency effects on non-US tax provisions
+Weighing 2025Q3: revenue $27.5m (GAAP), book-to-bill 0.89, implied orders $24.5m, backlog $23.6m
+Weighing 2026Q1: revenue $30.2m (GAAP), book-to-bill 1.09, implied orders $33.0m, backlog $26.6m
+Weighing 2026Q2: revenue $30.3m (GAAP), book-to-bill 0.94, implied orders $28.5m, backlog $24.7m
+Weighing 2026Q3: revenue $24.6m (GAAP), book-to-bill 1.07, implied orders $26.3m, backlog $26.2m
+Q3 press release: adjusted Weighing revenue $26.9m (GAAP $24.6m after $2.3m tariff refunds), down 11.3% from $30.3m in Q2; adjusted bookings $28.6m, flat on Q2
+so Q2 revenue ran above orders (book-to-bill 0.94, backlog drawn down) and Q3 fell back toward the order rate; orders are flat on Q2 and about 17% above Q3 2025's ~$24.5m

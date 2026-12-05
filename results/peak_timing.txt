@@ -1,0 +1,8 @@
+cycle 2012-2016: share price peak 2014-04-03 ($18.18); trailing operating income peaked in the quarter to 2014-09-27, reported about 2014-11-06; trailing revenue peaked in the quarter to 2014-09-27
+   price peak came 7.1 months before the peak earnings were reported; the stock was -5% from its peak by then, and -27% over the following 12 months
+cycle 2016-2020: share price peak 2018-08-21 ($44.50); trailing operating income peaked in the quarter to 2019-03-30, reported about 2019-05-09; trailing revenue peaked in the quarter to 2019-03-30
+   price peak came 8.6 months before the peak earnings were reported; the stock was -10% from its peak by then, and -42% over the following 12 months
+cycle 2020-2024: share price peak 2023-03-01 ($45.38); trailing operating income peaked in the quarter to 2023-07-01, reported about 2023-08-10; trailing revenue peaked in the quarter to 2023-07-01
+   price peak came 5.3 months before the peak earnings were reported; the stock was -20% from its peak by then, and -27% over the following 12 months
+
+average lead 7.0 months (n=3); prices are dividend-adjusted closes

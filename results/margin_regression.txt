@@ -1,0 +1,17 @@
+65 quarters from 2010-07-03 to 2026-10-03; 61 year-on-year changes
+dgm: n 61, R2 0.01; const +0.002 (t 0.57); dils +0.036 (t 0.91)
+dgm: n 61, R2 0.27; const +0.000 (t 0.04); dils +0.124 (t 3.25); drev +0.118 (t 3.77)
+dgm: n 61, R2 0.30; const -0.001 (t -0.23); dils +0.157 (t 3.71); drev +0.114 (t 4.11); deur +0.061 (t 1.36); dinr +0.046 (t 0.92)
+dom: n 61, R2 0.00; const -0.005 (t -0.55); dils -0.026 (t -0.28)
+dom: n 61, R2 0.27; const -0.009 (t -1.43); dils +0.164 (t 2.04); drev +0.255 (t 4.50)
+dom: n 61, R2 0.28; const -0.009 (t -0.88); dils +0.195 (t 1.96); drev +0.251 (t 4.51); deur +0.050 (t 0.61); dinr +0.013 (t 0.11)
+dgm 2011-2019: n 34, R2 0.16; const +0.001 (t 0.27); dils +0.078 (t 0.91); drev +0.106 (t 2.07)
+dgm 2020-2026: n 27, R2 0.40; const -0.000 (t -0.12); dils +0.153 (t 5.85); drev +0.119 (t 3.16)
+out of sample: fit to 2011-2020, predict 23 quarters 2021-2026: correlation 0.59, direction right 18 of 23
+a 10% weaker shekel (USD/ILS up 10%): gross margin +1.18 pts, about $4.0m a year; operating margin +1.56 pts, about $5.3m
+gross margin effect, one standard error either side: +0.82 to +1.55 pts per 10%
+dgm revenue only: n 61, R2 0.16; const -0.000 (t -0.13); drev +0.083 (t 2.66)
+spot 2026-12-03 USD/ILS 3.2644 vs Q3 2026 average 3.0209: operating margin +1.27 pts, about $4.3m a year on $340.9m revenue
+naive baseline (sign of revenue change), same 23 quarters: 15 of 23
+revenue-only model fit to 2011-2020: direction right 15 of 23, correlation 0.39
+dgm with acquisition-year dummy: n 61, R2 0.27; const -0.000 (t -0.04); dils +0.125 (t 3.14); drev +0.119 (t 3.52); acq +0.001 (t 0.13)

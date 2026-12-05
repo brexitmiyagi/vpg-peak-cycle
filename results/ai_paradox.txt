@@ -1,0 +1,2 @@
+2025: 51 weeks; VPG vs Nasdaq-100 corr +0.69, beta 1.48; USD/ILS vs Nasdaq-100 corr -0.10
+2026: 47 weeks; VPG vs Nasdaq-100 corr +0.43, beta 1.65; USD/ILS vs Nasdaq-100 corr -0.38

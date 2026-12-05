@@ -1,0 +1,9 @@
+peak 2018: operating margin 12.4%; year-end P/E 17.3x; a year earlier the stock was 14.4x the peak EPS
+   next two years: margin 10.1%, 8.4%; stock 30.23 -> 34.00 -> 31.48 (+4%)
+peak 2022: operating margin 12.1%; year-end P/E 14.7x; a year earlier the stock was 14.1x the peak EPS
+   next two years: margin 11.8%, 5.5%; stock 38.65 -> 34.07 -> 23.47 (-39%)
+2028 Street GAAP (SA) EPS $2.44 on $402.4m revenue implies about 11.6% operating margin at a 30% tax rate; price $51.36 = 21.1x
+2028 Street adjusted (Nasdaq) EPS $2.65 on $402.4m revenue implies about 12.6% operating margin at a 30% tax rate; price $51.36 = 19.4x
+   at 14.1x: GAAP $34.33, adjusted $37.29; discounted a year at 10%: $31.21 / $33.90
+   at 14.7x: GAAP $35.79, adjusted $38.88; discounted a year at 10%: $32.54 / $35.35
+   at 17.3x: GAAP $42.13, adjusted $45.76; discounted a year at 10%: $38.30 / $41.60

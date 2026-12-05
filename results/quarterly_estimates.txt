@@ -1,0 +1,20 @@
+quarter   revenue  Sensors S b-t-b  adj GM  adj OM  EPS@25%  EPS@32% consensus
+Q4 2026      88.5     39.5    1.25   40.2%   5.8%     0.24     0.22      0.16
+Q1 2027      90.5     41.5    1.15   40.8%   8.5%     0.39     0.35      0.29
+Q2 2027      93.0     43.0    1.10   41.2%   9.5%     0.45     0.41      0.37
+Q3 2027      94.5     44.0    1.05   41.6%  10.0%     0.48     0.44      0.47
+Q4 2027      95.5     44.0    1.00   41.6%  10.0%     0.49     0.44      0.52
+Q1 2028      95.6     44.0    1.00   41.6%  10.1%     0.49     0.45       nan
+Q2 2028      95.7     44.0    0.95   41.6%  10.1%     0.49     0.45       nan
+Q3 2028      95.2     43.4    0.95   41.6%   9.9%     0.48     0.44       nan
+Q4 2028      94.8     42.9    0.95   41.6%   9.7%     0.47     0.43       nan
+2027 adjusted EPS 1.81 at 25% tax, 1.64 at 32%, vs consensus 1.65
+Q4 guide: $84m-$91m at constant Q3 currency rates, excluding tariff refunds (Q3 press release)
+the gross margin is on the adjusted basis: Q3 was 39.3% adjusted and 40.2% as reported, because $2.3m of tariff refunds reduced reported revenue but not gross profit
+10% move in the shekel: 2027 operating income +6.1m on revenue 373.5m, EPS +0.34 at 25% tax (13.43m diluted shares)
+10% move in the shekel: 2027 operating income +6.1m on revenue 373.5m, EPS +0.31 at 32% tax (13.43m diluted shares)
+back to the Q3 average shekel (Q4-to-date is 4.8% weaker): EPS -0.16 at 25% tax
+2028 at 19% tax: revenue 381.3m, operating income 37.9m (9.9%), adjusted EPS 2.09, less Street adj-to-GAAP gap 0.21, plus humanoid plan 0.24 = GAAP EPS 2.13
+2028 at 25% tax: revenue 381.3m, operating income 37.9m (9.9%), adjusted EPS 1.94, less Street adj-to-GAAP gap 0.21, plus humanoid plan 0.23 = GAAP EPS 1.95
+2028 at 32% tax: revenue 381.3m, operating income 37.9m (9.9%), adjusted EPS 1.76, less Street adj-to-GAAP gap 0.21, plus humanoid plan 0.21 = GAAP EPS 1.75
+Street GAAP 2028 EPS 2.44

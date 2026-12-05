@@ -1,0 +1,13 @@
+VPG   Vishay Precision Group    31.4x Dec 2027   20.1x Dec 2028  EPS growth +56%
+ST    Sensata Technologies       9.9x Dec 2027    9.3x Dec 2028  EPS growth +6%
+NOVT  Novanta                   30.3x Dec 2027   25.4x Dec 2028  EPS growth +19%
+TDY   Teledyne Technologies     24.6x Dec 2027   23.6x Dec 2028  EPS growth +4%
+ESE   ESCO Technologies         24.2x Sep 2027   20.5x Sep 2028  EPS growth +18%
+ALNT  Allient                   23.7x Dec 2027   21.0x Dec 2028  EPS growth +13%
+peer median: 24.2x year one, 21.0x year two
+Street GAAP (SA): 2027 $1.46, 2028 $2.44; adjusted (Nasdaq): 2027 $1.65, 2028 $2.65
+SA average target $74.33 = 28.1x adjusted 2028, 30.5x GAAP 2028
+Nasdaq average target $81.00 = 30.6x adjusted 2028, 33.3x GAAP 2028
+SA low target $61.00 = 23.1x adjusted 2028, 25.1x GAAP 2028
+VPG at the peer median 21.0x adjusted 2028 EPS: $55.47
+short interest 1,282,758 / 63-day average volume 344,325 = 3.7 days to cover

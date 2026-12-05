@@ -1,0 +1,9 @@
+sold at $51.36 (3.89m shares), T-bill 4.22%: adjusted 2028 EPS $2.65 -> $2.39 (-9.7%); P/E at $51.36 21.5x
+sold at $51.36 (3.89m shares), T-bill 4.22%: GAAP 2028 EPS $2.44 -> $2.23 (-8.6%); P/E at $51.36 23.1x
+sold at $51.36 (3.89m shares), VPG cash yield 1.38%: adjusted 2028 EPS $2.65 -> $2.19 (-17.4%); P/E at $51.36 23.5x
+sold at $60.00 (3.33m shares), T-bill 4.22%: adjusted 2028 EPS $2.65 -> $2.47 (-6.7%); P/E at $51.36 20.8x
+sold at $60.00 (3.33m shares), T-bill 4.22%: GAAP 2028 EPS $2.44 -> $2.30 (-5.5%); P/E at $51.36 22.3x
+sold at $60.00 (3.33m shares), VPG cash yield 1.38%: adjusted 2028 EPS $2.65 -> $2.26 (-14.6%); P/E at $51.36 22.7x
+sold at $42.39 (4.72m shares), T-bill 4.22%: adjusted 2028 EPS $2.65 -> $2.28 (-13.8%); P/E at $51.36 22.5x
+sold at $42.39 (4.72m shares), T-bill 4.22%: GAAP 2028 EPS $2.44 -> $2.13 (-12.7%); P/E at $51.36 24.2x
+sold at $42.39 (4.72m shares), VPG cash yield 1.38%: adjusted 2028 EPS $2.65 -> $2.09 (-21.1%); P/E at $51.36 24.6x

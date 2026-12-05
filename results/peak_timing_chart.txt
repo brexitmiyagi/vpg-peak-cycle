@@ -1,0 +1,3 @@
+month +0: price 100.0, operating income 100.0
+month +9: price 84.0, operating income 135.9
+month +18: price 64.6, operating income 80.1

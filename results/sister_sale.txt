@@ -1,0 +1,11 @@
+VSH sold 17,250,000 shares at $50.00: $862.5m gross, $830.3m net
+offer price vs Dec 31 2025 close $14.49: 3.45x; vs Jun 29 close $56.28: -11.2%; vs Jun 18 peak $64.9: -23.0%
+VSH Dec 3 close $26.07: offer buyers -47.9%, $413m on paper
+VSH vote: Ruta Zandman 44.3% before the sale, 41.4% after; family trust alone 35.2%
+VPG shelf + prospectus: 484 sentences over 120 characters; word-for-word in VSH's June shelf + prospectus: 103 (21%); in Ouster's July prospectus: 0
+vsh_424b5_2026-06-30.txt: 'the stock prices of many companies in the semiconductor industry have recently increased substantially'
+   counsel: Troutman Pepper Locke
+vpg_424b5_2026-11-25.txt: 'the stock prices of many companies in our industry have recently increased substantially'
+   counsel: Troutman Pepper Locke
+VPG on VSH's terms (same 11.2% discount to the Jun 30 close): $133.18, 1,501,701 shares for $200m vs 3,894,081 at $51.36
+VPG Q2 2026 revenue $83.9m vs guide low $85m; quarter ended Jul 4, reported Aug 5

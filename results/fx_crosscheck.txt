@@ -1,0 +1,13 @@
+9M 2026 vs 9M 2025: shekel 16.0% stronger on average (USD/ILS 3.5139 -> 3.0303)
+VPG's own figure, all currencies: revenue +1.8m, costs +9.8m, operating income -8.0m
+my regression, shekel only: -6.6m on 9M revenue of 253.4m
+ratio, VPG's figure to the regression: 1.21
+VPG's realised figure scaled to a 10% shekel move: -5.0m of operating income over nine months, about -6.7m a year
+10-K Item 7A, 10% adverse move in all currencies, effect on net earnings:
+   2021: $3.0m
+   2022: $3.6m
+   2023: $3.7m
+   2024: $4.1m
+   2025: $2.9m
+   realised, annualised: -6.7m of operating income per 10% shekel move, about -5.0m of net earnings at a 25% tax rate, against the 10-K model's 2.9m for 10% in all currencies
+   caveat: the 10-Q figure includes every currency, and the 10-K model also counts remeasurement gains and losses on balance-sheet items

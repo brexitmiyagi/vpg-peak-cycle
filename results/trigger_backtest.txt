@@ -1,0 +1,28 @@
+Trigger 1: Vishay book-to-bill below 1.0
+   2015Q2 (1.05 -> 0.99) | 2015-08-04 | prior 6m: VPG -18%, vs IWM -23% | 3m: VPG -8%, vs IWM -5% | 6m: VPG -17%, vs IWM +0% | 12m: VPG -1%, vs IWM -1%
+   2018Q3 (1.17 -> 0.95) | 2018-10-30 | prior 6m: VPG +13%, vs IWM +15% | 3m: VPG +0%, vs IWM +2% | 6m: VPG +16%, vs IWM +11% | 12m: VPG +7%, vs IWM +1%
+   2020Q2 (1.17 -> 0.82) | 2020-08-04 | prior 6m: VPG -23%, vs IWM -16% | 3m: VPG +7%, vs IWM +1% | 6m: VPG +24%, vs IWM -19% | 12m: VPG +36%, vs IWM -11%
+   2022Q3 (1.07 -> 0.88) | 2022-11-02 | prior 6m: VPG +5%, vs IWM +11% | 3m: VPG +32%, vs IWM +22% | 6m: VPG +15%, vs IWM +19% | 12m: VPG -7%, vs IWM -4%
+   2025Q3 (1.02 -> 0.97) | 2025-11-05 | prior 6m: VPG +47%, vs IWM +22% | 3m: VPG +49%, vs IWM +43% | 6m: VPG +73%, vs IWM +57% | 12m: VPG +14%, vs IWM +2%
+
+Trigger 2: AMAT + LRCX + KLAC revenue growth turns negative year on year
+   2011Q3 (y/y +17% -> -16%) | 2011-11-20 | prior 6m: VPG -20%, vs IWM -7% | 3m: VPG +9%, vs IWM -9% | 6m: VPG -0%, vs IWM -10% | 12m: VPG -14%, vs IWM -29%
+   2016Q1 (y/y +3% -> -2%) | 2016-05-20 | prior 6m: VPG +10%, vs IWM +14% | 3m: VPG +13%, vs IWM +2% | 6m: VPG +41%, vs IWM +22% | 12m: VPG +35%, vs IWM +9%
+   2018Q4 (y/y +0% -> -5%) | 2019-02-19 | prior 6m: VPG -23%, vs IWM -16% | 3m: VPG +14%, vs IWM +16% | 6m: VPG -11%, vs IWM -8% | 12m: VPG -7%, vs IWM -16%
+   2023Q2 (y/y +3% -> -12%) | 2023-08-20 | prior 6m: VPG -19%, vs IWM -18% | 3m: VPG -13%, vs IWM -10% | 6m: VPG -2%, vs IWM -11% | 12m: VPG -21%, vs IWM -39%
+Vishay book-to-bill: average 3m VPG +16%, vs IWM +12% (n=5)
+Vishay book-to-bill: average 6m VPG +22%, vs IWM +14% (n=5)
+Vishay book-to-bill: average 12m VPG +10%, vs IWM -2% (n=5)
+equipment revenue: average 3m VPG +6%, vs IWM -0% (n=4)
+equipment revenue: average 6m VPG +7%, vs IWM -2% (n=4)
+equipment revenue: average 12m VPG -2%, vs IWM -19% (n=4)
+
+base rate: all 12-month windows starting on any trading day since 2011, VPG vs IWM
+   median -5%, share negative 58%, n=179
+
+robustness: average VPG return minus benchmark (number of events behind it)
+   Vishay book-to-bill below 1.0 vs IWM: 3m +12% (1/5 below), 6m +14% (1/5 below), 9m +15% (1/5 below), 12m -2% (3/5 below)
+   Vishay book-to-bill below 1.0 vs SOXX: 3m +5% (3/5 below), 6m -8% (4/5 below), 9m -11% (3/5 below), 12m -30% (5/5 below)
+   equipment revenue turns negative vs IWM: 3m -0% (2/4 below), 6m -2% (3/4 below), 9m -12% (4/4 below), 12m -19% (3/4 below)
+   equipment revenue turns negative vs SOXX: 3m -6% (3/4 below), 6m -12% (3/4 below), 9m -30% (4/4 below), 12m -41% (4/4 below)
+the equipment trigger was on my Sell list (v11) before this test was run; its dates are approximate (quarter end + ~50 days)

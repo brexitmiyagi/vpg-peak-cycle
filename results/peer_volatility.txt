@@ -1,0 +1,8 @@
+VPG   2015-25 operating margin: mean 8.1%, high 12.4%, low 1.4%, worst peak-to-trough 7.9 pts (64% of the high), variation 0.42; 2028 P/E 20.1x
+ST    2015-25 operating margin: mean 12.8%, high 20.2%, low 3.8%, worst peak-to-trough 16.4 pts (81% of the high), variation 0.42; 2028 P/E 9.3x
+NOVT  2015-25 operating margin: mean 10.2%, high 12.5%, low 7.7%, worst peak-to-trough 2.9 pts (24% of the high), variation 0.15; 2028 P/E 25.4x
+TDY   2015-25 operating margin: mean 15.2%, high 18.8%, low 11.2%, worst peak-to-trough 2.0 pts (11% of the high), variation 0.17; 2028 P/E 23.6x
+ESE   2015-25 operating margin: mean 12.6%, high 15.9%, low 5.9%, worst peak-to-trough 8.7 pts (55% of the high), variation 0.21; 2028 P/E 20.5x
+ALNT  2015-25 operating margin: mean 7.2%, high 9.0%, low 5.7%, worst peak-to-trough 3.3 pts (37% of the high), variation 0.13; 2028 P/E 21.0x
+peers only: 2028 P/E = 30.7 -50.6 x variation (n=5); at VPG's 0.42: 9.5x vs actual 20.1x
+note: ESCO before 2023 uses EBIT (no operating income tag); Sensata 2023-24 include goodwill impairments

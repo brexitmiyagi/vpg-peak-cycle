@@ -1,0 +1,11 @@
+core at peak-year multiples: $32.20; left for humanoids $19.16 a share, $257m
+same, ATM fully sold at the current price: $29.75; left for humanoids $21.61 a share, $290m
+same, ATM half sold: $30.98; left for humanoids $20.38 a share, $274m
+2028 humanoid revenue needed to be worth that at end-2028:
+  20% operating margin, 25x: $89m (6.6x management's $13.5m); at $150-250 of content a robot, 358k-597k robots
+  20% operating margin, 35x: $64m (4.7x management's $13.5m); at $150-250 of content a robot, 256k-426k robots
+  30% operating margin, 25x: $60m (4.4x management's $13.5m); at $150-250 of content a robot, 239k-398k robots
+  30% operating margin, 35x: $43m (3.2x management's $13.5m); at $150-250 of content a robot, 170k-284k robots
+world humanoid shipments 2026: 50,000-60,000 (Counterpoint, Smart Analytics Global)
+management's humanoid plan ($13.5m in 2028) at 30% margin and 35x: $6.07 a share
+target = core $32.20 + plan $6.07 = $38.27; vs $51.36 = -25%; the price still carries $13.09 a share ($176m) above management's own humanoid plan

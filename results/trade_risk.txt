@@ -1,0 +1,12 @@
+vol 66%: stop $60 (+17%) touched within 12 months about 81% of the time
+vol 66%: stop $68 (+32%) touched within 12 months about 67% of the time
+vol 66%: stop $80 (+56%) touched within 12 months about 50% of the time
+   a stop with only a 30% chance of being touched in a year sits near $102 at 66% vol
+vol 95%: stop $60 (+17%) touched within 12 months about 87% of the time
+vol 95%: stop $68 (+32%) touched within 12 months about 77% of the time
+vol 95%: stop $80 (+56%) touched within 12 months about 64% of the time
+   a stop with only a 30% chance of being touched in a year sits near $137 at 95% vol
+put spreads, Nasdaq option chain as of Dec 4 2026 (delayed; quotes are wide and open interest tiny):
+   2027-05-21 50/35: costs $6.58 at mid ($10.55 at the worst fill), pays up to $15.00; payoff 1.3x to 0.4x net; break-even $43.42 to $39.45; open interest 1 and 6
+   2027-05-21 45/35: costs $3.78 at mid ($7.05 at the worst fill), pays up to $10.00; payoff 1.6x to 0.4x net; break-even $41.23 to $37.95; open interest 5 and 6
+   2027-03-19 50/40: costs $4.62 at mid ($7.55 at the worst fill), pays up to $10.00; payoff 1.2x to 0.3x net; break-even $45.38 to $42.45; open interest 53 and 2

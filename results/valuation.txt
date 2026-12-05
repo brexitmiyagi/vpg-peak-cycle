@@ -1,0 +1,15 @@
+2026E revenue $340.9m, 2028E $405.0m at 9% a year; trailing adj EBITDA margin about 7.5%
+multiples: median 8.5x, pre-2025 high 11.4x
+   plan lands, old high multiple: margin 19.5% x 11.4x -> $65.91  (weight 15%)
+     plan lands, median multiple: margin 19.5% x 8.5x -> $50.35  (weight 35%)
+            half the margin gain: margin 13.5% x 8.5x -> $36.23  (weight 35%)
+        margin stays where it is: margin 7.5% x 8.5x -> $22.11  (weight 15%)
+weighted value $43.50 vs $51.36 = -15%
+if the whole ATM sells at $51.36: weighted value per share becomes $44.93
+at $51.36 and 8.5x the 2028 EBITDA margin needed is 19.9% (plan 18.5%-20.5%)
+odds on the plan landing needed to justify $51.36: 84%
+  at spot shekel:    plan lands, old high multiple: margin 19.5% -> $65.91
+  at spot shekel:      plan lands, median multiple: margin 19.5% -> $50.35
+  at spot shekel:             half the margin gain: margin 14.3% -> $38.06
+  at spot shekel:         margin stays where it is: margin 9.1% -> $25.77
+weighted value with the shekel at spot $44.69 vs $51.36 = -13%

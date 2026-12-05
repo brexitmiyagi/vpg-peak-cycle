@@ -1,0 +1,7 @@
+check: S&P trailing operating P/E end-2022 from totals 19.4x vs per share 19.5x
+end-2016: VPG 18.90 / 2018 EPS 1.75 = 10.8x; S&P 2238.83 / 2018 operating EPS 152.80 = 14.7x; VPG relative 0.74
+end-2020: VPG 31.48 / 2022 EPS 2.63 = 12.0x; S&P 3756.07 / 2022 operating EPS 196.95 = 19.1x; VPG relative 0.63
+Dec 4 2026: VPG 51.36 / Street GAAP 2028 EPS 2.44 = 21.1x; S&P 7297.07 / 2028 consensus 495 = 14.7x; VPG relative 1.43
+Dec 4 2026: VPG 51.36 / Street adjusted 2028 EPS 2.65 = 19.4x; S&P 7297.07 / 2028 consensus 495 = 14.7x; VPG relative 1.32
+VPG at its average past relative (0.68) on today's S&P 2028 multiple: 10.1x, $26.61 on adjusted 2028 EPS (price today over EPS two years out, so no discounting)
+caveat: history divides by the EPS that actually came, which investors did not know; that flatters VPG's past cheapness. The S&P side has the same bias, so the relative figure is the fairer one.

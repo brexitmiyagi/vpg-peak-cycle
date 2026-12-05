@@ -1,0 +1,5 @@
+average daily volume, last 63 sessions to 2026-12-02: 344,325
+at $51.36, 3,894,081 shares at 10% of volume: 113 sessions
+at $51.36, 3,894,081 shares at 20% of volume: 57 sessions
+at $42.39, 4,718,094 shares at 10% of volume: 137 sessions
+at $42.39, 4,718,094 shares at 20% of volume: 69 sessions

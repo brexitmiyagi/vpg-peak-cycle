@@ -1,0 +1,4 @@
+last 52 weeks: VPG weekly vol 95%, Sensata 34%, correlation 0.54, beta to Sensata 1.50; pair vol 79% (hedge removes 30% of variance); VPG beta to USD/ILS -3.66
+last 156 weeks: VPG weekly vol 66%, Sensata 38%, correlation 0.44, beta to Sensata 0.78; pair vol 60% (hedge removes 20% of variance); VPG beta to USD/ILS -2.51
+so per $100 short VPG, about $150 long Sensata on the one-year beta
+borrow: 0.41% a year at Interactive Brokers (one source, no timestamp); short interest 3.7 days of volume

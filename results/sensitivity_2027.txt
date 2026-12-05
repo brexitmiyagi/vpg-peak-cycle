@@ -1,0 +1,11 @@
+next-quarter Sensors revenue growth = -0.002 + 0.225 x (book-to-bill - 1), n=17
+incremental Sensors gross margin on revenue changes: 58.4%
+
+2027 adjusted EPS (25% tax); rows = Sensors book-to-bill through 2027, columns = shekel vs Q4-2026 level
+book-to-bill  shekel 10% stronger  unchanged  10% weaker
+        1.25                 1.72       2.07        2.42
+        1.15                 1.53       1.88        2.22
+        1.05                 1.35       1.69        2.03
+        0.95                 1.17       1.51        1.84
+        0.85                 1.00       1.33        1.66
+Seeking Alpha consensus 2027 normalized EPS: $1.65 (3 analysts, read 5 Dec 2026)

@@ -1,0 +1,21 @@
+2026E revenue by segment: Sensors $144.6m, Weighing Solutions $110.5m, Measurement Systems $85.8m; total $340.9m
+segment-mix gross margin 2026E 39.29% (reported 9M consolidated 39.27%)
+Sensors 9M 2026 bookings about $145.1m vs revenue $105.1m (book-to-bill 1.38); annualised bookings $193.4m = +34% over 2026E Sensors revenue
+trailing opex $125.4m; USD/ILS 9M 2026 average 3.0306, spot 3.2644 (+7.4% log)
+orders cool (Sensors +12%)
+  revenue $364.7m (+7.0%); gross margin 40.9% (mix 39.1%, FX +0.92, absorption +0.80); opex $124.5m; operating margin 6.7%; EPS $1.27
+base (Sensors +25%)
+  revenue $385.5m (+13.1%); gross margin 41.2% (mix 38.9%, FX +0.92, absorption +1.45); opex $125.5m; operating margin 8.7%; EPS $1.73
+order book converts (Sensors +34%)
+  revenue $401.3m (+17.7%); gross margin 41.6% (mix 38.7%, FX +0.92, absorption +1.93); opex $126.2m; operating margin 10.1%; EPS $2.11
+Street 2027: revenue $377.4m, EPS $1.46 GAAP (SA) / $1.65 adjusted (Nasdaq)
+value per share today: rows = 2028 operating margin, columns = P/E on 2028 EPS
+              12x      14x      17x      20x      25x      30x
+    8%      18.20    21.23    25.78    30.33    37.91    45.50   (EPS $1.67)
+   10%      22.75    26.54    32.23    37.91    47.39    56.87   (EPS $2.09)
+   12%      27.30    31.85    38.67    45.50    56.87    68.24   (EPS $2.50)
+   14%      31.85    37.16    45.12    53.08    66.35    79.62   (EPS $2.92)
+   16%      36.40    42.46    51.56    60.66    75.83    90.99   (EPS $3.34)
+full plan in 2028 (19.5% EBITDA, ~$17m D&A): operating margin 15.3%, EPS $3.19; Nasdaq average target $81 = 25.4x that, SA average $74.33 = 23.3x
+SA 2026 $0.03: 9M GAAP EPS was -$0.11, so it implies about $0.14 in Q4 (SA's Q4 line shows $0.11); GAAP basis
+Nasdaq 2026 $0.41: 9M adjusted EPS was $0.25, so it implies about $0.16 in Q4 (Nasdaq's Q4 line shows $0.16); adjusted basis

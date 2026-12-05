@@ -1,0 +1,19 @@
+         Q1 25: USD/ILS 3.6089  EUR/USD 1.0516
+         Q2 25: USD/ILS 3.5849  EUR/USD 1.1313
+         Q3 25: USD/ILS 3.3633  EUR/USD 1.1690
+         Q4 25: USD/ILS 3.2549  EUR/USD 1.1641
+         Q1 26: USD/ILS 3.1191  EUR/USD 1.1701
+         Q2 26: USD/ILS 2.9505  EUR/USD 1.1621
+         Q3 26: USD/ILS 3.0209  EUR/USD 1.1505
+ Q4 26 to date: USD/ILS 3.1681  EUR/USD 1.1115
+Q1 26: shekel +15.7% y/y, FX cost $1.3m of operating profit, $0.08m per 1%
+Q2 26: shekel +21.5% y/y, FX cost $3.3m of operating profit, $0.15m per 1%
+Q3 26: shekel +11.3% y/y, FX cost $3.4m of operating profit, $0.30m per 1%
+2026 pooled: $8.0m over 48.5 points = $0.16m a quarter per 1% (rough: the euro and rupee move too)
+spot 2026-12-03 USD/ILS 3.2644: shekel 7.5% weaker than the Q3 26 average
+  pooled: about $4.9m a year of operating profit at spot vs Q3 rates
+  Q1-style low: about $2.5m a year of operating profit at spot vs Q3 rates
+  Q3-style high: about $9.0m a year of operating profit at spot vs Q3 rates
+9M 2026 FX cost $8.1m; EUR/USD spot 1.0844 vs Q3 26 avg 1.1505 (-5.7%), which offsets some of it
+9M 2026 adjusted operating profit about $7.3m vs FX cost $8.1m
+shekel at its end-May low 2.8005; spot 3.2644; shekel down 14.2% in dollar terms

@@ -1,0 +1,5 @@
+capex as % of revenue: 2017 4.0%, 2018 4.4%, 2019 3.7%, 2020 8.5%, 2021 5.4%, 2022 5.9%, 2023 4.3%, 2024 3.0%, 2025 2.6%; 2017-2025 average 4.6%
+trailing four quarters: operating cash flow $15.2m, capex $13.7m (4.1% of revenue), free cash flow $1.5m = 0.21% yield on $684m market cap
+return on invested capital, trailing: NOPAT $2.6m on $269m = 1.0% (30.4% tax)
+2018 peak: NOPAT $25.9m on $155m = 16.7%; FCF $22.1m; capex 4.4% of revenue
+2022 peak: NOPAT $35.5m on $279m = 12.7%; FCF $11.7m; capex 5.9% of revenue

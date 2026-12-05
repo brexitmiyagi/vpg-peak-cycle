@@ -1,0 +1,10 @@
+equipment revenue growth 0 quarters earlier vs VPG revenue growth: correlation 0.32 (n=60)
+equipment revenue growth 1 quarters earlier vs VPG revenue growth: correlation 0.55 (n=60)
+equipment revenue growth 2 quarters earlier vs VPG revenue growth: correlation 0.64 (n=60)
+equipment revenue growth 3 quarters earlier vs VPG revenue growth: correlation 0.66 (n=60)
+equipment revenue growth 4 quarters earlier vs VPG revenue growth: correlation 0.56 (n=59)
+VPG growth = -0.018 + 0.43 x equipment growth three quarters earlier, R2 0.43
+big three 2025Q4 +7.1% -> VPG revenue three quarters later +1.2%
+big three 2026Q1 +15.3% -> VPG revenue three quarters later +4.4%
+big three 2026Q2 +24.6% -> VPG revenue three quarters later +8.0%
+SEMI's 2027 wafer-fab equipment growth 21.8% -> VPG revenue growth about +6.9%; Street 2027 +10.7%, my base +13.1%

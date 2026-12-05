@@ -1,0 +1,3 @@
+50-day crosses under 200-day: 2026-10-02
+last close at or above the 200-day: 2026-10-09
+2026-12-04: close 51.36, 50-day 57.92, 200-day 73.96, -30.6% vs the 200-day

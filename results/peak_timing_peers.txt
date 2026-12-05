@@ -1,0 +1,27 @@
+BELFB 2012-2016: price peak 2014-11-05, peak earnings quarter 2015-12-31 (reported ~2016-02-29); price led by +15.8 months; stock -48% from peak at the report, +78% over the next 12 months
+BELFB 2016-2020: price peak 2017-10-03, peak earnings quarter 2019-03-31 (reported ~2019-05-10); price led by +19.2 months; stock -35% from peak at the report, -54% over the next 12 months
+BELFB 2020-2024: dropped (peak at the window edge)
+CTS 2012-2016: price peak 2014-04-02, peak earnings quarter 2015-06-28 (reported ~2015-08-07); price led by +16.2 months; stock -11% from peak at the report, +4% over the next 12 months
+CTS 2016-2020: price peak 2018-07-06, peak earnings quarter 2019-06-30 (reported ~2019-08-09); price led by +13.1 months; stock -25% from peak at the report, -25% over the next 12 months
+CTS 2020-2024: price peak 2024-11-06, peak earnings quarter 2022-12-31 (reported ~2023-03-01); price led by -20.2 months; stock -25% from peak at the report, +2% over the next 12 months
+KN 2012-2016: price peak 2014-08-26, peak earnings quarter 2015-09-30 (reported ~2015-11-09); price led by +14.5 months; stock -48% from peak at the report, -15% over the next 12 months
+KN 2016-2020: price peak 2019-11-05, peak earnings quarter 2019-09-30 (reported ~2019-11-09); price led by +0.1 months; stock -3% from peak at the report, -25% over the next 12 months
+KN 2020-2024: price peak 2022-01-04, peak earnings quarter 2023-09-30 (reported ~2023-11-09); price led by +22.1 months; stock -35% from peak at the report, +27% over the next 12 months
+LFUS 2012-2016: price peak 2016-03-29, peak earnings quarter 2014-09-27 (reported ~2014-11-06); price led by -16.7 months; stock -23% from peak at the report, +9% over the next 12 months
+LFUS 2016-2020: price peak 2018-06-20, peak earnings quarter 2019-03-30 (reported ~2019-05-09); price led by +10.6 months; stock -23% from peak at the report, -17% over the next 12 months
+LFUS 2020-2024: price peak 2021-11-17, peak earnings quarter 2022-12-31 (reported ~2023-03-01); price led by +15.4 months; stock -20% from peak at the report, -8% over the next 12 months
+ROG 2012-2016: price peak 2015-03-23, peak earnings quarter 2015-06-30 (reported ~2015-08-09); price led by +4.6 months; stock -30% from peak at the report, -2% over the next 12 months
+ROG 2016-2020: price peak 2019-05-03, peak earnings quarter 2017-12-31 (reported ~2018-03-01); price led by -14.1 months; stock -34% from peak at the report, +23% over the next 12 months
+ROG 2020-2024: price peak 2022-01-07, peak earnings quarter 2022-12-31 (reported ~2023-03-01); price led by +13.7 months; stock -44% from peak at the report, -28% over the next 12 months
+TTMI 2012-2016: dropped (peak at the window edge)
+TTMI 2016-2020: price peak 2018-08-02, peak earnings quarter 2017-07-03 (reported ~2017-08-12); price led by -11.7 months; stock -32% from peak at the report, +41% over the next 12 months
+TTMI 2020-2024: dropped (peak at the window edge)
+VICR 2012-2016: price peak 2015-04-13, peak earnings quarter 2012-09-30 (reported ~2012-11-09); price led by -29.1 months; stock -66% from peak at the report, +53% over the next 12 months
+VICR 2016-2020: dropped (peak at the window edge)
+VICR 2020-2024: price peak 2021-11-17, peak earnings quarter 2021-09-30 (reported ~2021-11-09); price led by -0.3 months; stock -3% from peak at the report, -70% over the next 12 months
+VSH 2012-2016: price peak 2014-09-11, peak earnings quarter 2012-09-29 (reported ~2012-11-08); price led by -22.1 months; stock -48% from peak at the report, +41% over the next 12 months
+VSH 2016-2020: price peak 2018-07-17, peak earnings quarter 2019-03-30 (reported ~2019-05-09); price led by +9.7 months; stock -31% from peak at the report, -3% over the next 12 months
+VSH 2020-2024: price peak 2023-07-18, peak earnings quarter 2023-04-01 (reported ~2023-05-11); price led by -2.2 months; stock -19% from peak at the report, -5% over the next 12 months
+
+20 company-cycles: the price peaked before the peak earnings report in 12; median lead 7.1 months
+median distance below the price peak at the time of the report: -30%; median next-12-month return after it: -2% (n=20)

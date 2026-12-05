@@ -1,0 +1,9 @@
+trailing four quarters: revenue $333.9m, GAAP operating income $3.8m; adding back 9M restructuring, margin 1.59%
+USD/ILS trailing average 3.0863, spot 2026-12-03 3.2644
+2027: on Street revenue $377.4m, history-based operating margin 5.6% -> EPS $1.03 vs Street $1.46 (-30%); Street EPS implies about 8.0% operating margin at 35% tax
+2028: on Street revenue $402.4m, history-based operating margin 7.3% -> EPS $1.41 vs Street $2.44 (-42%); Street EPS implies about 12.5% operating margin at 35% tax
+year-end P/E in years with GAAP EPS above $1: 2017 23.5x, 2018 17.3x, 2019 20.9x, 2021 25.1x, 2022 14.7x, 2023 18.1x; median 19.5x, high 25.1x
+at $51.36: 35.2x Street 2027, 21.1x Street 2028; Street average target $74.33 (low $61.0)
+target on Street 2028 EPS $2.44: median 19.5x -> $43.15; high 25.1x -> $55.52 (end-2027 value discounted a year at 10%)
+target on history-based 2028 EPS $1.41: median 19.5x -> $25.06; high 25.1x -> $32.25 (end-2027 value discounted a year at 10%)
+net margin check: Street 2028 net income $32.7m = 8.1% of revenue; VPG's best year (2022) was 9.9%, median 2011-2025 4.5%

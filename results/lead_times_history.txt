@@ -1,0 +1,58 @@
+archived DigiKey standard lead times for VPG foil resistors, weeks, by half-year
+   2020H2: all parts median 19 (n=1); excluding the 19-week family: median 19, max 19, n=1
+   2021H1: all parts median 19 (n=9); excluding the 19-week family: median 19, max 29, n=7
+   2021H2: all parts median 19 (n=7); excluding the 19-week family: median 29, max 64, n=4
+   2022H1: all parts median 23 (n=4); excluding the 19-week family: median 27, max 27, n=2
+   2022H2: all parts median 19 (n=66); excluding the 19-week family: median 49, max 49, n=11
+   2023H1: all parts median 27 (n=46); excluding the 19-week family: median 27, max 62, n=28
+   2023H2: all parts median 21 (n=5); excluding the 19-week family: median 24, max 27, n=2
+   2024H1: all parts median 13 (n=4); excluding the 19-week family: median 13, max 16, n=4
+   2024H2: all parts median 13 (n=5); excluding the 19-week family: median 13, max 16, n=4
+   2025H1: all parts median 16 (n=1); excluding the 19-week family: median 16, max 16, n=1
+
+same part: highest archived reading in mid-2022 to mid-2023 vs DigiKey on 5 Dec 2026
+   Y0007100K000T9L: 30 weeks (20230205) -> 38 weeks now (+8)
+   Y0007100R000T9L: 30 weeks (20230528) -> 38 weeks now (+8)
+   Y002410K0000B0L: 49 weeks (20221127) -> 30 weeks now (-19)
+   Y002410K0000B9L: 49 weeks (20221130) -> 30 weeks now (-19)
+   Y002410R1000B0L: 49 weeks (20221201) -> 30 weeks now (-19)
+   Y00242K00000B0L: 49 weeks (20221209) -> 30 weeks now (-19)
+   Y0024400R000B0L: 49 weeks (20221201) -> 30 weeks now (-19)
+   Y0024400R000B9L: 49 weeks (20221129) -> 30 weeks now (-19)
+   Y00535K00000J0L: 39 weeks (20230131) -> 46 weeks now (+7)
+   Y005610R0000K0L: 24 weeks (20230201) -> 46 weeks now (+22)
+   Y00561K00000K0L: 24 weeks (20230204) -> 40 weeks now (+16)
+   Y005620K0000K0L: 24 weeks (20230207) -> 40 weeks now (+16)
+   Y006210K0000T9L: 30 weeks (20230209) -> 38 weeks now (+8)
+   Y0069500R000J0L: 22 weeks (20230131) -> 37 weeks now (+15)
+   Y0069500R000J9L: 22 weeks (20230204) -> 46 weeks now (+24)
+   Y0078100R000B9L: 49 weeks (20230127) -> 30 weeks now (-19)
+   Y070610K0000T9L: 27 weeks (20230607) -> 38 weeks now (+11)
+   Y07061K00000T9L: 27 weeks (20230127) -> 38 weeks now (+11)
+   Y07851K00000T9L: 27 weeks (20220701) -> 38 weeks now (+11)
+   Y0785500R000T9L: 30 weeks (20230605) -> 38 weeks now (+8)
+   Y09260R50000F9L: 62 weeks (20230127) -> 32 weeks now (-30)
+   Y092650R0000T9L: 62 weeks (20230206) -> 31 weeks now (-31)
+   Y1073100R000F0L: 27 weeks (20230201) -> 27 weeks now (+0)
+   Y107310K0000B0L: 27 weeks (20230128) -> 16 weeks now (-11)
+   Y107310K0000T9L: 27 weeks (20230208) -> 27 weeks now (+0)
+   Y10731K00000T9L: 27 weeks (20230131) -> 27 weeks now (+0)
+   Y107322K1000B9L: 27 weeks (20230127) -> 16 weeks now (-11)
+   Y10732K74000A0L: 27 weeks (20230131) -> 16 weeks now (-11)
+   Y10735K00000B0L: 27 weeks (20230128) -> 16 weeks now (-11)
+   Y10735R01200B9L: 27 weeks (20230208) -> 27 weeks now (+0)
+   Y149635R7000B0W: 19 weeks (20221128) -> 12 weeks now (-7)
+   Y14964K87000T0R: 19 weeks (20221002) -> 12 weeks now (-7)
+   Y162210R0000A0L: 52 weeks (20230204) -> 32 weeks now (-20)
+   Y16900R50000D9L: 62 weeks (20230127) -> 32 weeks now (-30)
+   34 parts: median 27 weeks then vs 30 now; longer now on 13, same on 4, shorter on 17
+
+same part: latest archived reading from 2024-2025 (the trough) vs today
+   Y07851K00000T9L: 13 weeks (20240604) -> 38 weeks now
+   Y08562R00000F9W: 13 weeks (20240710) -> 39 weeks now
+   Y09261R00000B0L: 13 weeks (20240921) -> 31 weeks now
+   Y1073350R000T9L: 16 weeks (20250621) -> 27 weeks now
+   Y10735K00000B0L: 16 weeks (20240422) -> 16 weeks now
+   Y116950K0000T9R: 13 weeks (20241012) -> 32 weeks now
+
+today, all 48 parts read: median 30 weeks, range 12-46

@@ -1,0 +1,8 @@
+Y14870R10000B9W: quoted 34 weeks, stock 561; on order due in 22, 25 weeks
+Y14870R01000B9W: quoted 34 weeks, stock 2; on order due in 2, 4 weeks
+Y14870R02000B9R: quoted 37 weeks, stock 25; on order due in 31, 33 weeks
+Y14870R20000B9R: quoted 34 weeks, stock 41; on order due in 9, 24 weeks
+Y14870R00500B9R: quoted 37 weeks, stock 0; on order due in 22, 23, 37 weeks
+
+11 scheduled arrivals: median 23 weeks out, latest 37 weeks; quoted lead times 34-37 weeks
+one day's read of five parts in one series (CSM); open orders could have been placed at any time, so this is a consistency check, not a measured lead time
